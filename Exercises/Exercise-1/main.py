@@ -1,5 +1,6 @@
 import requests
 import zipfile
+import aiohttp
 
 download_uris = [
     "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2220_Q1.zip",
